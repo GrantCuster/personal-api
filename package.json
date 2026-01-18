@@ -1,0 +1,19 @@
+{
+  "name": "email-api",
+  "version": "1.0.0",
+  "description": "Personal Gmail API server",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "auth": "node src/auth.js"
+  },
+  "keywords": ["gmail", "email", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "googleapis": "^128.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
